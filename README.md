@@ -1,0 +1,1 @@
+Rust CLI that reads YAML HTTP cache rules, encodes payloads through a base-thirty-two stream, renders an ASCII bar chart, and exits cleanly on SIGPIPE.
